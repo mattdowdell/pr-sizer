@@ -118,7 +118,7 @@ jobs:
           persist-credentials: false
 
       - name: Lint actionlint
-        uses: reviewdog/action-actionlint@a8ac3eea598697a830f7d8e701fc9fcbfde88974  # v1.80.0
+        uses: reviewdog/action-actionlint@21b0d2b49e827194ccb5d015624c00b5a84c093b  # v1.85.0
         with:
           fail_level: any
 
